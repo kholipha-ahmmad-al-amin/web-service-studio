@@ -1,0 +1,7 @@
+{
+  "name": "web-service-studio",
+  "title": "Web Service Studio",
+  "kind": "web",
+  "index": 242,
+  "description": "A functional browser based web service studio project with interactive inputs and visible calculated results."
+}
